@@ -1,0 +1,82 @@
+
+        .tittle-1{
+            margin-left: 13px;
+
+        }
+        .thumbnail{
+            width: 100%;
+            border-radius: 2px;
+        }
+        .author-info{
+            margin-top: 8px;
+            color: gray;
+            font-size: 12px;
+            margin-left: 13px;
+            margin-bottom: 10px;
+        }
+        .video-status{
+            line-height: 2px;
+            color: gray;
+            font-size: 12px;
+            margin-left: 13px;
+            margin-top: 8px;
+            cursor: text;
+        }
+        .video-preview{
+            cursor: pointer;
+
+        }
+
+        .Channel-logo{
+            display: inline-block;
+            width: 50;
+            vertical-align: top;
+        }
+        .Video-discription{
+            display: inline-block;
+            width: 75%;
+        }
+        .logo{
+            border-radius: 45px;
+            height: 40px;
+        }
+        .Thumbnail-box{
+            margin-bottom: 8px;
+            position: relative;
+        }
+        .css-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            column-gap: 15px;
+            row-gap: 15px;
+        }
+        .video-time{
+            position: absolute;
+            background-color: black;
+            color: white;
+            bottom: 10px;
+            right: 5px;
+            padding-left: 3px;
+            padding-right: 3px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            font-family: Roboto,Arial;
+            font-size: 14px;
+            border-radius: 4px;
+        }
+        @media(max-width: 950px){
+            .css-grid{
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (min-width: 951px) and (max-width: 1200px){
+            .css-grid{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        @media (min-width: 1201px){
+            .css-grid{
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+        }
+       
